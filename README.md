@@ -28,11 +28,14 @@ Este projeto foi desenhado com foco em extração de valor através de dados. O 
 * **Análise de Dados:** Microsoft Excel (integração via porta serial para Data Logging).
 
 ## 🚀 Como reproduzir este projeto
-1. Faça o download do arquivo executável (`.hex`) ou clone este repositório.
-2. Importe o código no ambiente [Microsoft MakeCode para micro:bit](https://makecode.microbit.org/).
-3. Faça o flash do código para a sua placa micro:bit.
-4. Com a placa conectada via USB, abra o Microsoft Excel e ative o suplemento de **Data Streamer** para iniciar a captura de dados em tempo real.
+## 🚀 Como reproduzir este projeto
 
+Para editar ou rodar este repositório diretamente no MakeCode:
+1. Abra o ambiente [Microsoft MakeCode para micro:bit](https://makecode.microbit.org/).
+2. Clique em **Importar** e depois em **Importar URL**.
+3. Cole o link deste repositório (`https://github.com/Sandro-Clara/decibelimetro`) e clique em importar.
+4. Faça o flash do código para a sua placa micro:bit.
+5. Com a placa conectada via USB, abra o Microsoft Excel e ative o suplemento **Data Streamer** para iniciar a captura de dados em tempo real.
 ---
 *Desenvolvido por [Sandro Clara](https://github.com/Sandro-Clara) | Focado na interseção entre Hardware, Software e Análise de Produto.*
 #### Metadados (usados para pesquisa, renderização)
