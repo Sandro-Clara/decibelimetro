@@ -1,23 +1,40 @@
+# 📊 Decibelímetro IoT: Monitoramento e Extração de Dados com micro:bit
 
-> Abrir essa página em [https://sandro-clara.github.io/decibelimetro/](https://sandro-clara.github.io/decibelimetro/)
+Um produto IoT desenvolvido para captar, monitorar e analisar os níveis de ruído em ambientes de aprendizagem e laboratórios, estruturando dados em tempo real para tomada de decisão.
 
-## Usar como extensão
+## 🎯 Visão de Produto: O Problema e a Solução
 
-Este repositório pode ser adicionado como **extensão** no MakeCode.
+**O Problema:** 
+Ambientes colaborativos, como Laboratórios Maker, frequentemente atingem níveis de ruído que podem prejudicar a concentração, a comunicação e o bem-estar dos usuários. Sem métricas claras, a gestão do ambiente baseia-se apenas em percepções subjetivas.
 
-* abrir [https://makecode.microbit.org/](https://makecode.microbit.org/)
-* clique em **Novo Projeto**
-* clique em **Extensões** em baixo do menu com ícone de engrenagem
-* procure por **https://github.com/sandro-clara/decibelimetro** e importe
+**A Solução (O Produto):** 
+Desenvolvi um decibelímetro inteligente utilizando hardware micro:bit programado em TypeScript. O dispositivo atua em duas frentes:
+1. **Feedback Imediato (Front-end físico):** Avisos visuais na matriz de LED do dispositivo alertam os usuários instantaneamente quando o ruído ultrapassa o limite saudável.
+2. **Inteligência de Dados (Back-end/Analytics):** O sistema exporta os dados de captação de áudio via porta serial diretamente para o **Microsoft Excel**, permitindo armazenamento, criação de dashboards e análise histórica.
 
-## Editar este projeto
+## 👥 Usuários e Impacto
+* **Público-alvo:** Gestores de espaço, professores e frequentadores do laboratório.
+* **Impacto:** Transformação de um problema comportamental (barulho) em um dado mensurável. Permite identificar quais dias, horários e tipos de projetos geram picos de ruído, otimizando o agendamento de atividades e melhorando a qualidade de vida no ambiente.
 
-Para editar este repositório no MakeCode.
+## 📈 Análise de Dados e Métricas
+Este projeto foi desenhado com foco em extração de valor através de dados. O fluxo analítico consiste em:
+* **Coleta Contínua:** Amostragem do nível de som ambiente em intervalos regulares.
+* **Integração:** Envio serial contínuo para estruturação de tabelas no Excel.
+* **Ações de Negócio:** A partir dos dados tabulados, é possível gerar gráficos de calor (heatmaps) de uso do laboratório e tomar decisões baseadas em evidências (Data-Driven) sobre a capacidade e lotação do espaço.
 
-* abrir [https://makecode.microbit.org/](https://makecode.microbit.org/)
-* clique em **Importar** e depois clique em **Importar URL**
-* cole **https://github.com/sandro-clara/decibelimetro** e clique em importar
+## 🛠️ Stack Tecnológico e Ferramentas
+* **Hardware:** Placa micro:bit (sensores de som embarcados).
+* **Linguagem:** TypeScript / Ecossistema MakeCode.
+* **Análise de Dados:** Microsoft Excel (integração via porta serial para Data Logging).
 
+## 🚀 Como reproduzir este projeto
+1. Faça o download do arquivo executável (`.hex`) ou clone este repositório.
+2. Importe o código no ambiente [Microsoft MakeCode para micro:bit](https://makecode.microbit.org/).
+3. Faça o flash do código para a sua placa micro:bit.
+4. Com a placa conectada via USB, abra o Microsoft Excel e ative o suplemento de **Data Streamer** para iniciar a captura de dados em tempo real.
+
+---
+*Desenvolvido por [Sandro Clara](https://github.com/Sandro-Clara) | Focado na interseção entre Hardware, Software e Análise de Produto.*
 #### Metadados (usados para pesquisa, renderização)
 
 * for PXT/microbit
